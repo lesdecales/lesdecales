@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F4C5C" />
+      <stop offset="100%" stop-color="#1D7874" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB703" />
+      <stop offset="100%" stop-color="#FB8500" />
+    </linearGradient>
+  </defs>
+  <!-- Background rounded card shape -->
+  <rect x="10" y="10" width="180" height="180" rx="40" fill="url(#bgGrad)" />
+
+  <!-- Abstract shifted / connected nodes representing neurodiversity (different pathways) -->
+  <circle cx="70" cy="70" r="22" fill="#2EC4B6" opacity="0.9" />
+  <circle cx="130" cy="130" r="26" fill="url(#accentGrad)" opacity="0.95" />
+  <circle cx="135" cy="70" r="14" fill="#8AB17D" opacity="0.85" />
+
+  <!-- Connecting dynamic path ("décalé") -->
+  <path d="M 70 70 Q 100 100 130 130" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.8" />
+  <path d="M 70 70 L 135 70" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6,6" stroke-linecap="round" fill="none" opacity="0.6" />
+
+  <!-- Central focal point representing unique perspective -->
+  <circle cx="100" cy="100" r="10" fill="#FFFFFF" />
+  <circle cx="100" cy="100" r="5" fill="#0F4C5C" />
+</svg>
