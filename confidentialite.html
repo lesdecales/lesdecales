@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Politique de confidentialité et conformité RGPD de Les Décalés.">
+    <meta name="theme-color" content="#0F4C5C">
+    <title>Politique de confidentialité & RGPD | Les Décalés</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header" role="banner">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="logo.svg" alt="Les Décalés" class="logo-icon" width="40" height="40">
+                <span class="logo-text">Les Décalés</span>
+            </a>
+            <nav class="nav" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="index.html#emploi" class="nav-link">Emploi</a></li>
+                    <li><a href="index.html#formation" class="nav-link">Formation</a></li>
+                    <li><a href="index.html#sport" class="nav-link">Sport</a></li>
+                    <li><a href="index.html#neuroatypies" class="nav-link">Neuroatypies</a></li>
+                    <li><a href="mentions-legales.html" class="nav-link btn btn-primary">Mentions légales</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main" class="article-page">
+        <div class="container" style="padding: var(--space-12) 0;">
+            <h1>Politique de confidentialité et conformité RGPD</h1>
+            <p><strong>Dernière mise à jour :</strong> 23 décembre 2026</p>
+            <p><em>Modèle à personnaliser avec vos coordonnées exactes et vos outils actifs avant mise en production.</em></p>
+
+            <h2>1. Responsable de traitement et point de contact</h2>
+            <p>Les traitements de données personnelles réalisés via ce site sont placés sous la responsabilité de <strong>Les Décalés</strong> ([contact@lesdecales.fr] ; DPO le cas échéant : [dpo@lesdecales.fr]).</p>
+
+            <h2>2. Données collectées, finalités et bases légales</h2>
+            <ul>
+                <li><strong>Newsletter / veille éditoriale :</strong> adresse e-mail — base légale : <em>consentement</em> (art. 6.1.a RGPD), retrait à tout moment via le lien de désinscription.</li>
+                <li><strong>Formulaire de contact / proposition de ressource :</strong> identité, e-mail, message — base légale : <em>intérêt légitime</em> ou <em>consentement</em>.</li>
+                <li><strong>Mesure d'audience & sécurité technique :</strong> journaux serveur, traceurs éventuels — base légale : <em>intérêt légitime</em> ou <em>consentement</em> selon la nature du traceur.</li>
+            </ul>
+
+            <h2>3. Destinataires et transferts hors UE</h2>
+            <p>L'accès aux données est limité aux personnes habilitées et aux sous-traitants techniques (hébergement, routage e-mail). En cas de transfert hors Union européenne / EEE, des garanties appropriées (décision d'adéquation, clauses contractuelles types) sont encadrées.</p>
+
+            <h2>4. Durées de conservation</h2>
+            <ul>
+                <li><strong>Prospects / abonnés newsletter :</strong> jusqu'au désabonnement ou à défaut [3 ans] après le dernier contact actif.</li>
+                <li><strong>Demandes de contact :</strong> durée de traitement puis archivage limité [ex. 1 an].</li>
+                <li><strong>Traceurs de mesure d'audience (si exemptés) :</strong> durée de vie recommandée jusqu'à 13 mois et conservation maximale de 25 mois.</li>
+            </ul>
+
+            <h2>5. Vos droits (art. 15 à 22 RGPD)</h2>
+            <p>Vous disposez des droits d'accès, de rectification, d'effacement, de limitation, d'opposition, de portabilité et de retrait du consentement. Pour les exercer : <a href="mailto:contact@lesdecales.fr">contact@lesdecales.fr</a>. Vous pouvez également introduire une réclamation auprès de la <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a>.</p>
+
+            <h2>6. Cookies et traceurs</h2>
+            <p>Les traceurs non essentiels au fonctionnement du service nécessitent un consentement préalable, libre et éclairé, avec une possibilité de refus aussi simple que l'acceptation et un retrait à tout moment.</p>
+        </div>
+    </main>
+    <footer class="footer" role="contentinfo">
+        <div class="container footer-bottom">
+            <p>&copy; <span data-live-year>2026</span> Les Décalés — <a href="mentions-legales.html">Mentions légales</a></p>
+            <p class="footer-live-time">Mise à jour : <time id="live-footer-datetime" datetime="2026-12-23T11:25:00+01:00">23 décembre 2026 — 11:25 (CET)</time></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+    (function(){function u(){var n=new Date(),y=document.querySelector('[data-live-year]');if(y)y.textContent=String(n.getFullYear());var t=document.getElementById('live-footer-datetime');if(t){var d=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',day:'numeric',month:'long',year:'numeric'}).format(n);var h=new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(n);t.textContent=d+' — '+h+' (CET/CEST)';t.setAttribute('datetime',n.toISOString());}}u();setInterval(u,1000);})();
+    </script>
+</body>
+</html>
