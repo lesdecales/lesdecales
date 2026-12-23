@@ -404,3 +404,49 @@
   };
 
 })();
+
+// === Menu déroulant Neuroatypies ===
+document.addEventListener('DOMContentLoaded', function () {
+    const dropdowns = document.querySelectorAll('.nav-dropdown');
+    dropdowns.forEach(function (dropdown) {
+        const toggle = dropdown.querySelector('.nav-dropdown-toggle');
+        if (!toggle) return;
+
+        toggle.addEventListener('click', function (e) {
+            const isMobile = window.innerWidth <= 768;
+            if (isMobile || !dropdown.classList.contains('open')) {
+                e.preventDefault();
+                const willOpen = !dropdown.classList.contains('open');
+                dropdowns.forEach(function (d) {
+                    d.classList.remove('open');
+                    const t = d.querySelector('.nav-dropdown-toggle');
+                    if (t) t.setAttribute('aria-expanded', 'false');
+                });
+                if (willOpen) {
+                    dropdown.classList.add('open');
+                    toggle.setAttribute('aria-expanded', 'true');
+                }
+            }
+        });
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!e.target.closest('.nav-dropdown')) {
+            dropdowns.forEach(function (d) {
+                d.classList.remove('open');
+                const t = d.querySelector('.nav-dropdown-toggle');
+                if (t) t.setAttribute('aria-expanded', 'false');
+            });
+        }
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+            dropdowns.forEach(function (d) {
+                d.classList.remove('open');
+                const t = d.querySelector('.nav-dropdown-toggle');
+                if (t) t.setAttribute('aria-expanded', 'false');
+            });
+        }
+    });
+});
